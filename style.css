@@ -1,0 +1,81 @@
+/* Reset - odstranění výchozího stylu pro všechny elementy */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header {
+    margin-bottom: 2rem;
+       text-align: center;
+}
+
+
+/* Základ celé stránky */
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.6;
+    background-color: #F5F5F5;
+    color: #333;
+    padding: 40px;
+}
+/* Omezí šířku obsahu */
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+/* Text */
+p {
+    margin-bottom: 1rem;
+}
+/* Seznam */
+ul{
+    margin-left: 1.2rem;
+}
+section{
+    margin-bottom: 2rem;
+}
+/* Obrázek */
+figure {
+    margin-top: 1rem;
+}
+img{
+    max-width: 100%;
+    border-radius: 12px;
+}
+figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #999;
+}
+
+form div {
+    margin-bottom: 1rem;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+}
+button {
+    padding: 12px 24px;
+    font-size: 1.1rem;
+    background-color: #333;
+    cursor: pointer;
+}
+footer {
+    text-align: center;
+    margin-top: 2rem;
+    color: #999;
+}
